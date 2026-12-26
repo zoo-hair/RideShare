@@ -74,3 +74,14 @@ Desktop.ini
 
 # Nested clone directory (if any)
 /RideShare/
+
+# Unnecessary / Figma Make template & reference files
+client/AGENTS.md
+client/CLAUDE.md
+client/guidelines/
+client/.figma/backup/
+client/.figma/README.md
+client/default_shadcn_theme.css
+client/postcss.config.mjs
+client/.mise.toml
+output/
