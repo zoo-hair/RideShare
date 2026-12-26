@@ -1,0 +1,43 @@
+@theme inline {
+  --color-canvas: var(--campus-bg);
+  --color-panel: var(--campus-panel);
+  --color-ink: var(--campus-text);
+  --color-quiet: var(--campus-muted);
+  --color-line: var(--campus-line);
+  --color-brand: var(--campus-primary);
+  --color-onbrand: var(--campus-on-primary);
+  --color-accent-orange: #f97316;
+  --shadow-campus: var(--campus-shadow);
+  --font-campus: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+@layer base {
+  .campus {
+    --campus-bg: #fff;
+    --campus-panel: #fff7ed;
+    --campus-text: #1f1f1f;
+    --campus-muted: #5f5f5f;
+    --campus-line: #eae2da;
+    --campus-primary: #c2410c;
+    --campus-on-primary: #fff;
+    --campus-shadow: 0 4px 16px #49250009;
+    color-scheme: light;
+  }
+  .campus[data-theme='dark'] {
+    --campus-bg: #0d0d0d;
+    --campus-panel: #1a1a1a;
+    --campus-text: #f5f5f5;
+    --campus-muted: #a3a3a3;
+    --campus-line: #2e2e2e;
+    --campus-primary: #ff8a1f;
+    --campus-on-primary: #000;
+    --campus-shadow: none;
+    color-scheme: dark;
+  }
+  .campus :focus-visible {
+    outline: 2px solid var(--campus-primary);
+    outline-offset: 3px;
+  }
+  .campus button:not(:disabled), .campus summary { cursor: pointer; }
+  .campus dialog::backdrop { background: #17100caa; }
+}

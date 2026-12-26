@@ -1,0 +1,10 @@
+{
+  "description": "Connects riders and drivers seamlessly, offering a premium ride-sharing experience with intuitive design and engaging animations for enhanced user interaction.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
